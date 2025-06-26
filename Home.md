@@ -6,7 +6,7 @@ Bem-vindo à Wiki do repositório Estruturas de Dados em C. Aqui você encontrar
 
 Listas:
 
-* Lista Sequencial
+* ./Lista Sequencial
 * Lista Sequencial Ordenada 
 * Lista Sequencial Circular
 * Lista Encadeada
