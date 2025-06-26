@@ -1,22 +1,20 @@
-# Lista Sequencial Ordenada
-
-## Descrição
+# Descrição
 
 A **Lista Sequencial Ordenada** é uma estrutura de dados linear baseada em vetor com tamanho fixo, que mantém os elementos sempre em ordem crescente. Sua principal característica é preservar a ordenação automaticamente durante as inserções, utilizando deslocamento de elementos e busca binária para otimizar determinadas operações.
 
-## Principais Operações
+# Principais Operações
 
-### Inicialização
+## Inicialização
 
 * `lso_inicializar(int capacidade)`  
 Aloca memória e cria uma lista com a capacidade desejada.
 
-### Inserção
+## Inserção
 
 * `lso_inserir(lista, item)`  
 Insere um item na posição correta para manter a ordenação da lista.
 
-### Remoção
+## Remoção
 
 * `lso_remover_inicio(lista)`  
 Remove o primeiro item da lista.
@@ -27,7 +25,7 @@ Remove o último item.
 * `lso_remover_meio(lista, posicao)`  
 Remove um item de uma posição específica, ajustando os elementos restantes.
 
-### Utilitários
+## Utilitários
 
 * `lso_exibir(lista)`  
 Imprime todos os elementos armazenados na lista.
@@ -53,7 +51,7 @@ Remove todos os elementos sem desalocar a memória.
 * `lso_liberar(&lista)`  
 Libera toda a memória associada à lista.
 
-## Observações
+# Observações
 
 * A ordenação é mantida automaticamente após cada inserção, o que evita a necessidade de ordenações posteriores.
 * A busca binária reduz o tempo de busca para O(log n), mas as inserções ainda exigem deslocamento de elementos, com custo O(n).
