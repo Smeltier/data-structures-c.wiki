@@ -1,17 +1,15 @@
-# Lista Sequencial
-
-## Descrição
+# Descrição
 
 A ****Lista Sequencial**** é uma estrutura de dados linear baseada em um vetor com tamanho fixo, que permite armazenar elementos de forma contígua na memória. Sua implementação prioriza simplicidade e eficiência em operações de acesso por índice, inserção e remoção em posições específicas.
 
-## Principais Operações
+# Principais Operações
 
-### Inicialização
+## Inicialização
 
 * ``ls_inicializar(int capacidade)``
 Aloca memória e cria uma lista com a capacidade desejada.
 
-### Inserção
+## Inserção
 
 * ``ls_inserir_inicio(lista, item)``
 Insere um item na primeira posição, deslocando os demais elementos.
@@ -22,7 +20,7 @@ Adiciona um item ao final da lista.
 * ``ls_inserir_meio(lista, item, posicao)``
 Insere um item em uma posição específica, deslocando os elementos subsequentes.
 
-### Remoção
+## Remoção
 
 * ``ls_remover_inicio(lista)``
 Remove o primeiro item da lista.
@@ -33,7 +31,7 @@ Remove o último item.
 * ``ls_remover_meio(lista, posicao)``
 Remove um item de uma posição específica, ajustando os elementos restantes.
 
-### Utilitários
+## Utilitários
 
 * ``ls_exibir(lista)``
 Imprime todos os elementos armazenados na lista.
@@ -59,7 +57,7 @@ Remove todos os elementos sem desalocar a memória.
 * ``ls_liberar(&lista)``
 Libera toda a memória associada à lista.
 
-## Observações
+# Observações
 
 * A inserção e remoção em posições intermediárias têm custo O(n), pois requerem deslocamento dos elementos.
 * A lista não se expande automaticamente — sua capacidade é fixa, definida na inicialização.
