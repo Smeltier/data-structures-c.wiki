@@ -7,7 +7,7 @@ Bem-vindo à Wiki do repositório Estruturas de Dados em C. Aqui você encontrar
 Listas:
 
 * [Lista Sequencial](https://github.com/Smeltier/data-structures-c/wiki/Lista-Sequencial)
-* Lista Sequencial Ordenada 
+* [Lista Sequencial Ordenada](https://github.com/Smeltier/data-structures-c/wiki/Lista-Sequencial-Ordenada) 
 * Lista Sequencial Circular
 * Lista Encadeada
 * Lista Encadeada Ordenada
