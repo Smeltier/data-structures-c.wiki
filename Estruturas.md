@@ -32,3 +32,35 @@ Remove o último item.
 
 * ``ls_remover_meio(lista, posicao)``
 Remove um item de uma posição específica, ajustando os elementos restantes.
+
+### Utilitários
+
+* ``ls_exibir(lista)``
+Imprime todos os elementos armazenados na lista.
+
+* ``ls_buscar(lista, item)``
+Retorna a posição (1-based) do item na lista, ou 0 se não for encontrado.
+
+* ``ls_tamanho(lista)``
+Retorna o número de elementos atuais.
+
+* ``ls_capacidade(lista)``
+Retorna a capacidade máxima da lista.
+
+* ``ls_vazia(lista)``
+Verifica se a lista está vazia.
+
+* ``ls_cheia(lista)``
+Verifica se a lista atingiu sua capacidade máxima.
+
+* ``ls_limpar(lista)``
+Remove todos os elementos sem desalocar a memória.
+
+* ``ls_liberar(&lista)``
+Libera toda a memória associada à lista.
+
+## Observações
+
+* A inserção e remoção em posições intermediárias têm custo O(n), pois requerem deslocamento dos elementos.
+* A lista não se expande automaticamente — sua capacidade é fixa, definida na inicialização.
+* Ideal para situações em que o número máximo de elementos é conhecido previamente.
