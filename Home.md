@@ -1,3 +1,5 @@
+### Início:
+
 Bem-vindo à Wiki do repositório Estruturas de Dados em C. Aqui você encontrará uma documentação completa, separada por estrutura, com descrições, exemplos de uso, complexidades e detalhes internos de implementação. Cada página está dedicada a uma das estruturas implementadas neste repositório.
 
 Observação: Todas as estruturas deste repositório foram implementadas com o objetivo de compreender melhor seu funcionamento. Elas foram desenvolvidas ao longo da disciplina de Estruturas de Dados e Algoritmos do meu curso de graduação.
