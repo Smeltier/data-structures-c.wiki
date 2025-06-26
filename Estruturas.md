@@ -20,4 +20,15 @@ Insere um item na primeira posição, deslocando os demais elementos.
 Adiciona um item ao final da lista.
 
 * ``ls_inserir_meio(lista, item, posicao)``
-Insere um item em uma posição específica (baseada em 1), deslocando os elementos subsequentes.
+Insere um item em uma posição específica, deslocando os elementos subsequentes.
+
+### Remoção
+
+* ``ls_remover_inicio(lista)``
+Remove o primeiro item da lista.
+
+* ``ls_remover_fim(lista)``
+Remove o último item.
+
+* ``ls_remover_meio(lista, posicao)``
+Remove um item de uma posição específica, ajustando os elementos restantes.
