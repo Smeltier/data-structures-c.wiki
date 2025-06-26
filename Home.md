@@ -4,23 +4,23 @@ Bem-vindo à Wiki do repositório Estruturas de Dados em C. Aqui você encontrar
 
 Listas:
 
-> * Lista Sequencial
-* > Lista Sequencial Ordenada 
-* > Lista Sequencial Circular
-* > Lista Encadeada
-* > Lista Encadeada Ordenada
-* > Lista Encadeada Circular
+* Lista Sequencial
+* Lista Sequencial Ordenada 
+* Lista Sequencial Circular
+* Lista Encadeada
+* Lista Encadeada Ordenada
+* Lista Encadeada Circular
 
 Filas:
 
-> Fila Sequencial
-> Fila Encadeada
+* Fila Sequencial
+* Fila Encadeada
 
 Pilhas:
 
-> Pilha Sequencial
-> Pilha Encadeada
+* Pilha Sequencial
+* Pilha Encadeada
 
 Árvore:
 
-> Árvore Binária de Busca
+* Árvore Binária de Busca
