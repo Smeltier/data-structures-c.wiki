@@ -8,5 +8,5 @@ A ****Lista Sequencial**** é uma estrutura de dados linear baseada em um vetor 
 
 ### Inicialização
 
-* * ls_inicializar(int capacidade)
+* ``ls_inicializar(int capacidade)``
 Aloca memória e cria uma lista com a capacidade desejada.
