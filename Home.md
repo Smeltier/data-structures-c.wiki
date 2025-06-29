@@ -23,7 +23,7 @@ Pilhas:
 * Pilha Sequencial
 * Pilha Encadeada
 
-Árvore:
+Árvores:
 
 * Árvore Binária de Busca
 
